@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5ff"/></linearGradient>
+    <radialGradient id="o1"><stop offset="0" stop-color="#0969da" stop-opacity="0.1925"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2"><stop offset="0" stop-color="#8250df" stop-opacity="0.175"/><stop offset="1" stop-color="#8250df" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sc" x1="0" x2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#0969da" stop-opacity="0.063"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".6" stop-color="#0d1117"/><stop offset="1" stop-color="#0969da"/></linearGradient>
+    <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#d0d7de"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="320" rx="16"/></clipPath>
+    <style>
+      .n{font:800 66px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#tx);letter-spacing:-2.5px}
+      .r{font:600 14px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#0969da;letter-spacing:4px}
+      .s{font:500 16px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#57606a}
+      .c{font:500 15.5px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;opacity:0;animation:in .5s ease-out forwards}
+      .ln{fill:#57606a;opacity:.6}.kw{fill:#cf222e}.nm{fill:#0550ae}.pr{fill:#8250df}.st{fill:#0a3069}.tx{fill:#1f2328}
+      .cur{fill:#0969da;animation:b 1s steps(1) infinite}
+      .o1{animation:f1 14s ease-in-out infinite alternate}.o2{animation:f2 18s ease-in-out infinite alternate}
+      .scan{animation:sc 6s linear infinite}
+      .dot{fill:#0969da;animation:p 2s ease-in-out infinite}
+      @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+      @keyframes b{50%{opacity:0}}
+      @keyframes f1{to{transform:translate(160px,40px)}}
+      @keyframes f2{to{transform:translate(-200px,-30px)}}
+      @keyframes sc{from{transform:translateX(-400px)}to{transform:translateX(1300px)}}
+      @keyframes p{50%{opacity:.25}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#g)"/>
+    <ellipse class="o1" cx="260" cy="60" rx="380" ry="220" fill="url(#o1)"/>
+    <ellipse class="o2" cx="1000" cy="300" rx="420" ry="240" fill="url(#o2)"/>
+    <rect width="1200" height="320" fill="url(#d)" opacity=".6"/>
+    <rect class="scan" x="0" y="0" width="300" height="320" fill="url(#sc)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="16" fill="none" stroke="#d0d7de"/>
+  <circle class="dot" cx="70" cy="107" r="4"/>
+  <text x="84" y="112" class="r">SOFTWARE ENGINEER</text>
+  <text x="64" y="186" class="n">Pablo Cardoso</text>
+  <text x="64" y="228" class="s">APIs · Integrações · Automação · Sistemas completos</text>
+  <g transform="translate(626 52)">
+    <rect width="526" height="216" rx="12" fill="#ffffff" fill-opacity=".92" stroke="#d0d7de"/>
+    <path d="M12 .5h502a11.5 11.5 0 0 1 11.5 11.5v24H.5V12A11.5 11.5 0 0 1 12 .5z" fill="#f6f8fa"/>
+    <line x1="0" y1="36" x2="526" y2="36" stroke="#d0d7de"/>
+    <circle cx="20" cy="18" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18" r="5.5" fill="#febc2e"/><circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+    <text x="263" y="23" text-anchor="middle" style="font:500 12px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#57606a">pablo.ts</text>
+    <g transform="translate(22 76)"><text x="0" y="0" xml:space="preserve" class="c" style="animation-delay:0.30s"><tspan class="ln">1</tspan>  <tspan class="kw">const </tspan><tspan class="nm">pablo</tspan><tspan class="tx"> = {</tspan></text><text x="0" y="28" xml:space="preserve" class="c" style="animation-delay:0.65s"><tspan class="ln">2</tspan>  <tspan class="pr">  role</tspan><tspan class="tx">: </tspan><tspan class="st">"Software Engineer"</tspan><tspan class="tx">,</tspan></text><text x="0" y="56" xml:space="preserve" class="c" style="animation-delay:1.00s"><tspan class="ln">3</tspan>  <tspan class="pr">  stack</tspan><tspan class="tx">: [</tspan><tspan class="st">"C#"</tspan><tspan class="tx">, </tspan><tspan class="st">".NET"</tspan><tspan class="tx">, </tspan><tspan class="st">"TypeScript"</tspan><tspan class="tx">, </tspan><tspan class="st">"React"</tspan><tspan class="tx">],</tspan></text><text x="0" y="84" xml:space="preserve" class="c" style="animation-delay:1.35s"><tspan class="ln">4</tspan>  <tspan class="pr">  focus</tspan><tspan class="tx">: [</tspan><tspan class="st">"APIs"</tspan><tspan class="tx">, </tspan><tspan class="st">"Integrações"</tspan><tspan class="tx">, </tspan><tspan class="st">"Automação"</tspan><tspan class="tx">],</tspan></text><text x="0" y="112" xml:space="preserve" class="c" style="animation-delay:1.70s"><tspan class="ln">5</tspan>  <tspan class="tx">};</tspan></text></g>
+    <rect x="72" y="173" width="9" height="19" class="cur"/>
+  </g>
+</svg>

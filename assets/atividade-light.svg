@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+  <defs>
+    <linearGradient id="fa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0969da" stop-opacity=".45"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+    <linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#8250df"/></linearGradient>
+    <filter id="gw" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <style>
+      .t{font:600 13px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#0969da;letter-spacing:4px}
+      .sub{font:500 13px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#57606a}
+      .v{font:800 34px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0d1117;letter-spacing:-1px}
+      .l{font:500 13px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#57606a;letter-spacing:.5px}
+      .ax{font:500 12px ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;fill:#57606a}
+      .gl{stroke:#d0d7de;stroke-dasharray:3 6}
+      .k{opacity:0;animation:up .6s ease-out forwards}
+      .ln{stroke-dasharray:1600;stroke-dashoffset:1600;animation:dr 2.2s cubic-bezier(.4,0,.2,1) .4s forwards}
+      .ar{opacity:0;animation:fd 1.2s ease-out 1.4s forwards}
+      .pt{opacity:0;animation:fd .4s ease-out forwards}
+      .pk{animation:pl 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+      @keyframes dr{to{stroke-dashoffset:0}}
+      @keyframes fd{to{opacity:1}}
+      @keyframes pl{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="1199" height="469" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="48" y="54" class="t">ATIVIDADE</text>
+  <text x="1152" y="54" text-anchor="end" class="sub">últimos 12 meses · repositórios públicos e privados</text>
+  <g transform="translate(48 84)"><g class="k" style="animation-delay:0.00s">
+      <rect width="352" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="0" y="22" width="3" height="60" rx="1.5" fill="#0969da"/>
+      <text x="28" y="60" class="v">1.476</text>
+      <text x="28" y="86" class="l">contribuições</text>
+    </g></g><g transform="translate(424 84)"><g class="k" style="animation-delay:0.12s">
+      <rect width="352" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="0" y="22" width="3" height="60" rx="1.5" fill="#8250df"/>
+      <text x="28" y="60" class="v">217</text>
+      <text x="28" y="86" class="l">dias com atividade</text>
+    </g></g><g transform="translate(800 84)"><g class="k" style="animation-delay:0.24s">
+      <rect width="352" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="0" y="22" width="3" height="60" rx="1.5" fill="#0969da"/>
+      <text x="28" y="60" class="v">13 dias</text>
+      <text x="28" y="86" class="l">maior sequência</text>
+    </g></g>
+  <line x1="64" x2="1136" y1="408" y2="408" class="gl"/><text x="52" y="412" text-anchor="end" class="ax">0</text><line x1="64" x2="1136" y1="365" y2="365" class="gl"/><text x="52" y="369" text-anchor="end" class="ax">50</text><line x1="64" x2="1136" y1="322" y2="322" class="gl"/><text x="52" y="326" text-anchor="end" class="ax">100</text><line x1="64" x2="1136" y1="279" y2="279" class="gl"/><text x="52" y="283" text-anchor="end" class="ax">150</text><line x1="64" x2="1136" y1="236" y2="236" class="gl"/><text x="52" y="240" text-anchor="end" class="ax">200</text>
+  <path d="M64,382.2 C80.2,378.8 129.0,366.4 161.5,361.6 C193.9,356.7 226.4,372.7 258.9,353.0 C291.4,333.2 323.9,243.0 356.4,242.9 C388.8,242.7 421.3,344.5 453.8,352.1 C486.3,359.7 518.8,301.1 551.3,288.5 C583.8,275.8 616.2,279.4 648.7,276.4 C681.2,273.4 713.7,273.7 746.2,270.4 C778.7,267.1 811.2,254.8 843.6,256.6 C876.1,258.5 908.6,280.1 941.1,281.6 C973.6,283.0 1006.1,259.5 1038.5,265.2 C1071.0,271.0 1119.8,307.5 1136.0,316.0 L1136,408 L64,408 Z" fill="url(#fa)" class="ar"/>
+  <path d="M64,382.2 C80.2,378.8 129.0,366.4 161.5,361.6 C193.9,356.7 226.4,372.7 258.9,353.0 C291.4,333.2 323.9,243.0 356.4,242.9 C388.8,242.7 421.3,344.5 453.8,352.1 C486.3,359.7 518.8,301.1 551.3,288.5 C583.8,275.8 616.2,279.4 648.7,276.4 C681.2,273.4 713.7,273.7 746.2,270.4 C778.7,267.1 811.2,254.8 843.6,256.6 C876.1,258.5 908.6,280.1 941.1,281.6 C973.6,283.0 1006.1,259.5 1038.5,265.2 C1071.0,271.0 1119.8,307.5 1136.0,316.0" fill="none" stroke="url(#st)" stroke-width="6" opacity="0.35" filter="url(#gw)" class="ln"/>
+  <path d="M64,382.2 C80.2,378.8 129.0,366.4 161.5,361.6 C193.9,356.7 226.4,372.7 258.9,353.0 C291.4,333.2 323.9,243.0 356.4,242.9 C388.8,242.7 421.3,344.5 453.8,352.1 C486.3,359.7 518.8,301.1 551.3,288.5 C583.8,275.8 616.2,279.4 648.7,276.4 C681.2,273.4 713.7,273.7 746.2,270.4 C778.7,267.1 811.2,254.8 843.6,256.6 C876.1,258.5 908.6,280.1 941.1,281.6 C973.6,283.0 1006.1,259.5 1038.5,265.2 C1071.0,271.0 1119.8,307.5 1136.0,316.0" fill="none" stroke="url(#st)" stroke-width="3" stroke-linecap="round" class="ln"/>
+  <circle cx="64" cy="382.2" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.00s"/><circle cx="161.45454545454544" cy="361.56" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.08s"/><circle cx="258.9090909090909" cy="352.96" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.16s"/><circle cx="356.3636363636364" cy="242.88" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.24s"/><circle cx="453.8181818181818" cy="352.1" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.32s"/><circle cx="551.2727272727273" cy="288.46000000000004" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.40s"/><circle cx="648.7272727272727" cy="276.41999999999996" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.48s"/><circle cx="746.1818181818181" cy="270.4" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.56s"/><circle cx="843.6363636363636" cy="256.64" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.64s"/><circle cx="941.0909090909091" cy="281.58" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.72s"/><circle cx="1038.5454545454545" cy="265.24" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.80s"/><circle cx="1136" cy="315.98" r="4.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" class="pt" style="animation-delay:1.88s"/>
+  <circle cx="356.3636363636364" cy="242.88" r="6" fill="#0969da" class="pk"/>
+  <text x="64" y="438" text-anchor="middle" class="ax">jan</text><text x="161.45454545454544" y="438" text-anchor="middle" class="ax">fev</text><text x="258.9090909090909" y="438" text-anchor="middle" class="ax">mar</text><text x="356.3636363636364" y="438" text-anchor="middle" class="ax">abr</text><text x="453.8181818181818" y="438" text-anchor="middle" class="ax">mai</text><text x="551.2727272727273" y="438" text-anchor="middle" class="ax">jun</text><text x="648.7272727272727" y="438" text-anchor="middle" class="ax">jul</text><text x="746.1818181818181" y="438" text-anchor="middle" class="ax">ago</text><text x="843.6363636363636" y="438" text-anchor="middle" class="ax">set</text><text x="941.0909090909091" y="438" text-anchor="middle" class="ax">out</text><text x="1038.5454545454545" y="438" text-anchor="middle" class="ax">nov</text><text x="1136" y="438" text-anchor="middle" class="ax">dez</text>
+</svg>
